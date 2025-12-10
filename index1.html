@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kiều Đình Nam</title>
+  <meta name="description" content="Trang cá nhân - Kiều Đình Nam" />
+
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      background: radial-gradient( circle at 10% 10%, rgba(255,0,140,0.12), transparent 8% ),
+                  radial-gradient( circle at 90% 90%, rgba(0,230,255,0.06), transparent 8% ),
+                  linear-gradient(135deg,#0f172a,#021026 60% );
+      color:#e6eef8;
+      display:flex;align-items:center;justify-content:center;padding:40px;
+    }
+
+    /* Card */
+    .card{
+      width:100%;max-width:980px;border-radius:18px;padding:34px;backdrop-filter:blur(8px) saturate(1.1);
+      background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      box-shadow: 0 10px 40px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.04);
+      position:relative;overflow:hidden;border-top-left-radius:36px;border-bottom-right-radius:36px;
+    }
+
+    /* Neon header */
+    .hero{
+      display:flex;gap:20px;align-items:center;
+    }
+    .avatar{
+      min-width:120px;height:120px;border-radius:16px;flex-shrink:0;overflow:hidden;
+      background:linear-gradient(135deg,#ff0080,#00fff0);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#041029;
+      box-shadow: 0 8px 30px rgba(0,255,200,0.07), 0 0 30px rgba(255,0,140,0.06);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+
+    h1{
+      font-size:34px;line-height:1;color:transparent;
+      -webkit-text-stroke: 0.6px rgba(255,255,255,0.06);
+      background: linear-gradient(90deg,#fff 0%, #ffd1f1 20%, #a2fff6 100%);
+      -webkit-background-clip: text; background-clip:text;
+      text-shadow: 0 2px 16px rgba(255,0,140,0.14);
+    }
+    .tagline{color:#bcd6ee;margin-top:6px;font-size:14px}
+
+    .actions{margin-left:auto;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:12px;font-weight:600;border:1px solid rgba(255,255,255,0.06);cursor:pointer;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00));}
+
+    /* Grid */
+    .main{display:grid;grid-template-columns:1fr 320px;gap:28px;margin-top:26px}
+    .section{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+
+    .about p{color:#cbe6ff;line-height:1.6}
+
+    /* Contact */
+    .contact-list{display:flex;flex-direction:column;gap:10px}
+    .contact-item{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .icon{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:linear-gradient(135deg,#ff00b7,#00f0ff);color:#041029;font-weight:700}
+    a.link{color:#dff6ff;text-decoration:none;font-weight:600}
+
+    footer{margin-top:22px;text-align:center;color:rgba(220,235,255,0.6);font-size:13px}
+
+    /* Neon glow accent */
+    .glow{position:absolute;pointer-events:none;filter:blur(90px);opacity:0.9}
+    .glow.one{width:380px;height:380px;background:radial-gradient(circle,#ff00c8 0%, transparent 40%);left:-120px;top:-80px}
+    .glow.two{width:360px;height:360px;background:radial-gradient(circle,#00f0ff 0%, transparent 40%);right:-120px;bottom:-80px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .main{grid-template-columns:1fr}
+      .actions{display:none}
+      .avatar{min-width:96px;height:96px}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+
+    <div class="hero">
+      <div class="avatar">KD</div>
+      <div>
+        <h1>Kiều Đình Nam</h1>
+        <div class="tagline">Chào mừng đến trang cá nhân</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" onclick="scrollToSection('about')">Giới thiệu</button>
+        <button class="btn" onclick="scrollToSection('contact')">Liên hệ</button>
+      </div>
+    </div>
+
+    <div class="main">
+      <div>
+        <section id="about" class="section about">
+          <h3>Giới thiệu</h3>
+          <p style="margin-top:8px">Xin chào — tôi là <strong>Kiều Đình Nam</strong>. Đây là trang cá nhân được thiết kế với phong cách đậm cá tính: gradient, neon và glassmorphism. Bạn có thể cập nhật thông tin liên hệ hoặc liên kết mạng xã hội ở phần bên phải.</p>
+
+          <h4 style="margin-top:16px">Một vài điểm nổi bật</h4>
+          <ul style="margin-top:8px;line-height:1.6;color:#cdeeff">
+            <li>Thiết kế hướng hiện đại, dễ chỉnh sửa.</li>
+            <li>Thích hợp để triển khai nhanh trên GitHub Pages.</li>
+            <li>Responsive trên cả điện thoại và desktop.</li>
+          </ul>
+        </section>
+
+        <section class="section" style="margin-top:18px">
+          <h3>Dự án & Thư viện</h3>
+          <p style="margin-top:8px;color:#cbe6ff">Bạn có thể đặt liên kết tới GitHub, portfolio hoặc CV ở đây. Mẫu này được viết một file HTML nên dễ deploy — copy & paste vào repository và bật GitHub Pages.</p>
+        </section>
+      </div>
+
+      <aside>
+        <section id="contact" class="section">
+          <h3>Liên hệ</h3>
+          <div class="contact-list" style="margin-top:12px">
+            <div class="contact-item">
+              <div class="icon">@</div>
+              <div>
+                <div>Email</div>
+                <a class="link" href="mailto:k63.2411110202@gmail.com">k63.2411110202@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon">f</div>
+              <div>
+                <div>Facebook</div>
+                <a class="link" href="https://www.facebook.com/kieu.inh.nam.468056" target="_blank">facebook.com/kieu.inh.nam.468056</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon">in</div>
+              <div>
+                <div>LinkedIn</div>
+                <a class="link" href="https://linkedin.com/in/nam-kiều-đình-538510336" target="_blank">linkedin.com/in/nam-kiều-đình-538510336</a>
+              </div>
+            </div>
+
+            <div style="margin-top:12px;font-size:13px;color:rgba(220,235,255,0.7)">Muốn đổi nội dung, ảnh avatar, hoặc thêm liên kết? Sửa trực tiếp nội dung trong file HTML này.</div>
+          </div>
+        </section>
+
+        <section class="section" style="margin-top:18px;text-align:center">
+          <h4>Tiện ích</h4>
+          <p style="margin-top:8px;color:#cbe6ff">Nhấn nút bên dưới để sao chép HTML, hoặc dùng hướng dẫn để deploy lên GitHub Pages.</p>
+          <div style="display:flex;gap:8px;justify-content:center;margin-top:8px">
+            <button class="btn" onclick="copyHTML()">Sao chép HTML</button>
+            <a class="btn" href="#" onclick="showDeploy()">Hướng dẫn Deploy</a>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Kiều Đình Nam — Thiết kế nhanh & đẹp.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    function copyHTML(){
+      const html = `<!doctype html>\n` + document.documentElement.outerHTML;
+      navigator.clipboard.writeText(html).then(()=>{
+        alert('Đã sao chép toàn bộ HTML vào clipboard.');
+      }).catch(()=>alert('Không thể sao chép — hãy mở DevTools và copy thủ công.'));
+    }
+
+    function showDeploy(){
+      alert('Hướng dẫn nhanh:\n1. Tạo repository trên GitHub (public).\n2. Thêm file index.html với toàn bộ nội dung của canvas này.\n3. Vào Settings -> Pages -> chọn branch main (hoặc gh-pages) -> Save.\n4. Chờ vài phút, site sẽ hoạt động tại your-username.github.io/your-repo.');
+    }
+  </script>
+</body>
+</html>
